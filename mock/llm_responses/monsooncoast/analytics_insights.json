@@ -1,0 +1,15 @@
+{
+  "findings": [
+    "'kerala holiday packages' has the lowest CTR of all keywords despite high impressions.",
+    "'india honeymoon destinations' spends steadily with no conversions in 8 weeks.",
+    "Carousels and video scripts reach more people than single posts on Instagram.",
+    "'alleppey houseboat booking' gets clicks but few conversions, which suggests a landing-page mismatch."
+  ],
+  "actions": [
+    "Pause or rewrite the ad for 'kerala holiday packages'.",
+    "Move budget from 'india honeymoon destinations' to 'romantic houseboat kerala'.",
+    "Plan two carousels per week instead of one.",
+    "Point 'alleppey houseboat booking' ads to a houseboat-specific landing page."
+  ],
+  "_note": "Mock text contains no numbers on purpose, so the 'no numbers outside input' check passes. A second fixture below fails it."
+}

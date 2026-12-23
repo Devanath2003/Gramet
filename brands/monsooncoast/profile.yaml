@@ -1,0 +1,78 @@
+# MOCK BRAND - fictional company used only for testing. Not a real business.
+brand_id: monsooncoast
+brand:
+  name: Monsoon Coast Journeys
+  tagline: Private journeys through Kerala, planned around you
+  website: https://monsooncoast.example
+  logo: assets/logo.png
+  colours: {primary: "#0F4C45", secondary: "#C9A227", accent: "#E07A3F", background: "#FAF6EE", text: "#1E2A28"}
+  fonts: {heading: "Playfair Display", body: "Inter"}
+  voice:
+    tone: [warm, expert, calm, understated]
+    do:
+      - Write like a well-travelled friend who knows Kerala closely
+      - Use specific sensory detail (sounds, food, light, water)
+      - Lead with the traveller's experience, then the practical detail
+    dont:
+      - No hype, no exclamation marks in a row, no emojis on LinkedIn or blog
+      - Never promise weather, wildlife sightings or availability
+      - Never mention competitors
+    banned_words: [cheap, bargain, budget, hidden gem, paradise on earth, once-in-a-lifetime, bucket list, unbeatable, guaranteed]
+    sample_lines:
+      - "The backwaters are best heard before they are seen: oars, birds, a kettle somewhere on a houseboat."
+      - "We plan every day around how you like to travel, not around a fixed tour."
+      - "Slow mornings, private drivers, and someone in Kochi to call at any hour."
+product:
+  description: >-
+    Luxury private trips to Kerala, India, for travellers from the UK, US and Europe.
+    Every itinerary is custom-built with private transport, hand-picked hotels and houseboats,
+    and local experiences.
+  audience:
+    - name: UK couples 45-65
+      regions: [GB]
+      needs: [comfort, private travel, culture, good food, minimal planning effort]
+    - name: US honeymooners
+      regions: [US]
+      needs: [romance, privacy, unique stays, beach time]
+    - name: European wellness travellers
+      regions: [DE, NL, FR, CH]
+      needs: [Ayurveda, nature, slow travel, authenticity]
+  offers:
+    - {id: O1, name: Signature Kerala, summary: "7 nights: Kochi, Munnar tea hills, Alleppey houseboat, Marari beach", price_text: "from £2,450 per person"}
+    - {id: O2, name: Backwaters & Ayurveda, summary: "10 nights with a 5-night Ayurveda programme at a licensed retreat", price_text: "from £3,600 per person"}
+    - {id: O3, name: Kerala Honeymoon, summary: "6 nights: private houseboat, hill resort and beach villa", price_text: "from £2,900 per person"}
+  approved_facts:
+    - {id: F1, text: "Every trip is fully private, with a dedicated driver-guide.", source: "Company policy"}
+    - {id: F2, text: "The 7-night Signature Kerala journey starts from £2,450 per person, based on two sharing.", source: "2027 price list"}
+    - {id: F3, text: "Every trip includes 24/7 support from our team in Kochi.", source: "Company policy"}
+    - {id: F4, text: "A draft itinerary is sent within 48 hours of an enquiry.", source: "Company policy"}
+    - {id: F5, text: "October to March is the most popular season for backwaters and beaches.", source: "Kerala Tourism seasonal guide"}
+    - {id: F6, text: "June to September (monsoon) is the traditional season for Ayurveda treatments.", source: "Kerala Tourism Ayurveda guide"}
+    - {id: F7, text: "The 10-night Backwaters & Ayurveda journey starts from £3,600 per person.", source: "2027 price list"}
+    - {id: F8, text: "The 6-night Kerala Honeymoon starts from £2,900 per person.", source: "2027 price list"}
+    - {id: F9, text: "We have hosted more than 1,200 guests since 2018.", source: "Booking records (mock)"}
+    - {id: F10, text: "Kochi has direct and one-stop flights from London, Frankfurt and New York.", source: "Mock fact for testing"}
+  brochure: assets/brochure.pdf
+marketing:
+  pillars: [Backwaters and slow travel, Food and spice, Wellness and Ayurveda, Hills and tea country, Culture and festivals, Planning advice]
+  platforms: [blog, instagram, linkedin]
+  cadence_per_week: {blog: 1, instagram: 3, linkedin: 2}
+  cta: {text: "Plan your private Kerala journey", url: "https://monsooncoast.example/plan"}
+  utm_defaults: {medium_by_platform: {instagram: social, linkedin: social, blog: organic}}
+lead_reply:
+  from_name: Monsoon Coast Journeys
+  from_email: hello@monsooncoast.example
+  subject: "Your Kerala journey: brochure and next steps"
+  body_template: |
+    Dear {first_name},
+
+    Thank you for your enquiry. Our brochure is attached.
+    A travel designer will send you a draft itinerary within 48 hours.
+
+    Warm regards,
+    The Monsoon Coast team
+
+    To stop receiving emails from us, reply with "unsubscribe".
+analytics:
+  currency: GBP
+  thresholds: {min_ctr: 0.02, max_cpa: 60, min_engagement_rate: 0.01, min_impressions_for_flag: 1000}

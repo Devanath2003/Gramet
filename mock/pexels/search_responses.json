@@ -1,0 +1,81 @@
+{
+  "_note": "Mock Pexels search results keyed by query keyword. The mock client returns the first entry whose key appears in the image_brief; otherwise 'default'.",
+  "backwater": [
+    {
+      "id": 900001,
+      "photographer": "Mock Photographer",
+      "alt": "Calm backwater at dawn",
+      "src": {
+        "portrait": "mock/pexels/photos/backwaters_dawn.jpg"
+      }
+    }
+  ],
+  "houseboat": [
+    {
+      "id": 900001,
+      "photographer": "Mock Photographer",
+      "alt": "Calm backwater at dawn",
+      "src": {
+        "portrait": "mock/pexels/photos/backwaters_dawn.jpg"
+      }
+    }
+  ],
+  "tea": [
+    {
+      "id": 900002,
+      "photographer": "Mock Photographer",
+      "alt": "Tea hills in mist",
+      "src": {
+        "portrait": "mock/pexels/photos/tea_hills.jpg"
+      }
+    },
+    {
+      "id": 900006,
+      "photographer": "Mock Photographer",
+      "alt": "Cup of tea",
+      "src": {
+        "portrait": "mock/pexels/photos/tea_cup.jpg"
+      }
+    }
+  ],
+  "spice": [
+    {
+      "id": 900003,
+      "photographer": "Mock Photographer",
+      "alt": "Spice market",
+      "src": {
+        "portrait": "mock/pexels/photos/spice_market.jpg"
+      }
+    }
+  ],
+  "beach": [
+    {
+      "id": 900004,
+      "photographer": "Mock Photographer",
+      "alt": "Beach at sunset",
+      "src": {
+        "portrait": "mock/pexels/photos/beach_sunset.jpg"
+      }
+    }
+  ],
+  "ayurveda": [
+    {
+      "id": 900005,
+      "photographer": "Mock Photographer",
+      "alt": "Ayurveda treatment room",
+      "src": {
+        "portrait": "mock/pexels/photos/ayurveda_room.jpg"
+      }
+    }
+  ],
+  "default": [
+    {
+      "id": 900001,
+      "photographer": "Mock Photographer",
+      "alt": "Calm backwater at dawn",
+      "src": {
+        "portrait": "mock/pexels/photos/backwaters_dawn.jpg"
+      }
+    }
+  ]
+}

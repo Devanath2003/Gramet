@@ -1,0 +1,25 @@
+{
+  "_note": "Use these to test router fallback. Set MOCK_FAIL_PROVIDER=groq:429 in .env to make the mock router raise these.",
+  "groq_429": {
+    "status": 429,
+    "error": {
+      "message": "Rate limit reached",
+      "type": "rate_limit_exceeded"
+    }
+  },
+  "gemini_503": {
+    "status": 503,
+    "error": {
+      "message": "The model is overloaded",
+      "status": "UNAVAILABLE"
+    }
+  },
+  "nvidia_timeout": {
+    "status": "timeout",
+    "after_seconds": 30
+  },
+  "invalid_json": {
+    "status": 200,
+    "body": "Sure! Here is your post: {title: oops"
+  }
+}

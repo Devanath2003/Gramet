@@ -1,0 +1,19 @@
+{
+  "lookup_order": [
+    "mock/llm_responses/<brand_id>/<prompt_name>.json",
+    "error: missing mock file (fail loudly)"
+  ],
+  "brand_check": "The mock router returns brand_check_fail.json when the draft contains 'AMAZING' or a banned word, else brand_check_pass.json. This lets the rewrite loop be tested.",
+  "prompt_names": [
+    "cluster_topics",
+    "plan_week",
+    "article",
+    "social_post",
+    "repurpose",
+    "brand_check",
+    "rewrite",
+    "feedback_rule",
+    "analytics_insights",
+    "weekly_summary"
+  ]
+}

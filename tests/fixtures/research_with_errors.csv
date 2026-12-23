@@ -1,0 +1,12 @@
+topic,keyword_or_question,source,volume_band,intent,platform,priority,notes
+Kerala backwaters houseboat,luxury houseboat kerala,Keyword Planner,high,compare,blog,1,UK searches peak Oct-Jan
+Kerala backwaters houseboat,private houseboat alleppey overnight,Keyword Planner,medium,buy,blog,1,
+Best time to visit Kerala,best time to visit kerala,Google Trends,high,learn,blog,1,Evergreen planning query
+Best time to visit Kerala,is kerala good in monsoon,AlsoAsked,medium,learn,instagram,2,People also ask
+Kerala honeymoon,kerala honeymoon itinerary 7 days,Keyword Planner,medium,compare,blog,1,US focus
+Kerala honeymoon,romantic houseboat kerala,AnswerThePublic,low,buy,instagram,2,
+Kerala backwaters houseboat,Luxury Houseboat Kerala ,Manual,high,compare,blog,1,DUPLICATE of row 2 (case + trailing space)
+Best time to visit Kerala,best time to visit kerala,Manual,high,learn,blog,1,DUPLICATE of row 4
+Kerala food,kerala breakfast dishes,Manual,huge,learn,instagram,2,INVALID volume_band
+Kerala food,appam and stew,Manual,low,learn,instagram,7,INVALID priority
+Kerala beaches,,Manual,low,learn,instagram,2,INVALID missing keyword

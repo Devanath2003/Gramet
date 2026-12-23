@@ -1,0 +1,54 @@
+{
+  "week": "2026-W53",
+  "assignments": [
+    {
+      "slot_index": 0,
+      "topic": "Kerala itinerary",
+      "angle": "A 10-day private route for first-time visitors",
+      "format": "article",
+      "keyword": "kerala itinerary 10 days",
+      "pillar": "Planning advice"
+    },
+    {
+      "slot_index": 1,
+      "topic": "Kerala backwaters houseboat",
+      "angle": "What a private overnight houseboat is really like",
+      "format": "carousel",
+      "keyword": "private houseboat alleppey overnight",
+      "pillar": "Backwaters and slow travel"
+    },
+    {
+      "slot_index": 2,
+      "topic": "Ayurveda retreat Kerala",
+      "angle": "Three signs of an authentic Ayurveda retreat",
+      "format": "post",
+      "keyword": "authentic ayurveda retreat kerala",
+      "pillar": "Wellness and Ayurveda"
+    },
+    {
+      "slot_index": 3,
+      "topic": "Munnar tea hills",
+      "angle": "Morning walk through a working tea estate",
+      "format": "video_script",
+      "keyword": "munnar tea plantation visit",
+      "pillar": "Hills and tea country"
+    },
+    {
+      "slot_index": 4,
+      "topic": "Private tour vs group tour",
+      "angle": "Is a private driver-guide worth it?",
+      "format": "post",
+      "keyword": "is a private driver in india worth it",
+      "pillar": "Planning advice"
+    },
+    {
+      "slot_index": 5,
+      "topic": "Travel safety India",
+      "angle": "Questions first-time visitors to Kerala ask us",
+      "format": "post",
+      "keyword": "kerala travel tips first time",
+      "pillar": "Planning advice"
+    }
+  ],
+  "notes": "Avoided topics used in the last 4 weeks; balanced 3 pillars."
+}

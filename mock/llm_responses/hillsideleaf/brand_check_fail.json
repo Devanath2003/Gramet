@@ -1,0 +1,16 @@
+{
+  "pass": false,
+  "tone_score": 2,
+  "issues": [
+    {
+      "type": "tone",
+      "quote": "AMAZING deals you won't believe!!!",
+      "fix": "Use a calm, specific line about the experience instead of hype."
+    },
+    {
+      "type": "voice",
+      "quote": "hidden gem",
+      "fix": "Banned phrase. Describe the place specifically."
+    }
+  ]
+}

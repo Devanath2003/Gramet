@@ -1,0 +1,35 @@
+{
+  "posts": [
+    {
+      "platform": "instagram",
+      "hook": "70 to 80°C.",
+      "body": "That is the whole secret to green tea [F4].",
+      "facts_used": [
+        "F4"
+      ],
+      "image_brief": "tea cup"
+    }
+  ],
+  "carousel": {
+    "slides": [
+      {
+        "heading": "Bitter green tea?",
+        "line": "It's the water"
+      },
+      {
+        "heading": "Use 70 to 80°C",
+        "line": "Not boiling [F4]"
+      }
+    ]
+  },
+  "video_script": {
+    "hook": "Stop boiling your green tea.",
+    "beats": [
+      "Boil the kettle.",
+      "Wait a few minutes.",
+      "Pour and enjoy."
+    ],
+    "cta": "Start your Discovery Box",
+    "facts_used": []
+  }
+}

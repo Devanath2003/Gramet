@@ -1,0 +1,9 @@
+{
+  "findings": [
+    "CTR improved by 37% this month."
+  ],
+  "actions": [
+    "Increase budget by £500."
+  ],
+  "_note": "Test fixture: contains numbers not in the computed input. The code check must reject it."
+}

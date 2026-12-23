@@ -1,0 +1,20 @@
+{
+  "rows_in_file": 11,
+  "imported": 6,
+  "duplicates_removed": 2,
+  "invalid_rows": [
+    {
+      "line": 10,
+      "field": "volume_band"
+    },
+    {
+      "line": 11,
+      "field": "priority"
+    },
+    {
+      "line": 12,
+      "field": "keyword_or_question"
+    }
+  ],
+  "_note": "Line numbers count the header as line 1."
+}

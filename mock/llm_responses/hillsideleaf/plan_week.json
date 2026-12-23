@@ -1,0 +1,29 @@
+{
+  "week": "2026-W53",
+  "assignments": [
+    {
+      "slot_index": 0,
+      "topic": "Green tea brewing",
+      "angle": "Why your green tea tastes bitter",
+      "format": "article",
+      "keyword": "how to brew green tea properly",
+      "pillar": "Brewing guides"
+    },
+    {
+      "slot_index": 1,
+      "topic": "Green tea brewing",
+      "angle": "The 70-80°C rule",
+      "format": "carousel",
+      "keyword": "green tea water temperature",
+      "pillar": "Brewing guides"
+    },
+    {
+      "slot_index": 2,
+      "topic": "Tea gifts",
+      "angle": "A gift that tells a story",
+      "format": "post",
+      "keyword": "tea gift set for her",
+      "pillar": "Gifting"
+    }
+  ]
+}

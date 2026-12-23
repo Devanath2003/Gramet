@@ -1,0 +1,5 @@
+date,campaign,ad_group,keyword,impressions,clicks,cost,conversions
+2026-12-01,Camp A,Group 1,kw one,1000,50,75.0,2
+2026-12-01,Camp A,Group 1,kw two,2000,20,30.0,0
+2026-12-02,Camp A,Group 1,kw one,1000,30,45.0,1
+2026-12-02,Camp B,Group 2,kw three,500,25,50.0,5

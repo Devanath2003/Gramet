@@ -1,0 +1,79 @@
+{
+  "posts": [
+    {
+      "platform": "instagram",
+      "hook": "Ten days, three landscapes.",
+      "body": "Hills, backwaters, coast. A first Kerala trip, planned at your pace, with a private driver-guide [F1].",
+      "facts_used": [
+        "F1"
+      ],
+      "image_brief": "tea hills"
+    },
+    {
+      "platform": "instagram",
+      "hook": "The best season for backwaters?",
+      "body": "October to March is the most popular season for backwaters and beaches [F5].",
+      "facts_used": [
+        "F5"
+      ],
+      "image_brief": "backwater"
+    },
+    {
+      "platform": "linkedin",
+      "hook": "How we plan a first trip to Kerala",
+      "body": "We start with pace, not places. Then we build the route. A draft itinerary goes out within 48 hours [F4].",
+      "facts_used": [
+        "F4"
+      ],
+      "image_brief": "backwater"
+    },
+    {
+      "platform": "instagram",
+      "hook": "Day 7: nothing planned.",
+      "body": "On a houseboat, the schedule is the water. Our Signature Kerala journey starts from £2,450 per person [F2].",
+      "facts_used": [
+        "F2"
+      ],
+      "image_brief": "houseboat"
+    }
+  ],
+  "carousel": {
+    "slides": [
+      {
+        "heading": "10 days in Kerala",
+        "line": "A first-timer's private route"
+      },
+      {
+        "heading": "Days 1-2: Kochi",
+        "line": "Fishing nets, spice lanes, slow evenings"
+      },
+      {
+        "heading": "Days 3-5: Munnar",
+        "line": "Cool mornings in the tea hills"
+      },
+      {
+        "heading": "Days 6-7: Backwaters",
+        "line": "A private houseboat, at the water's pace"
+      },
+      {
+        "heading": "Days 8-10: Marari",
+        "line": "Beach, seafood, no schedule"
+      },
+      {
+        "heading": "Plan yours",
+        "line": "Draft itinerary within 48 hours [F4]"
+      }
+    ]
+  },
+  "video_script": {
+    "hook": "Ten days. Three Keralas.",
+    "beats": [
+      "Kochi at dusk: fishing nets rise.",
+      "Munnar at dawn: mist on the tea.",
+      "Alleppey at noon: a houseboat drifts.",
+      "Marari at sunset: nothing to do."
+    ],
+    "cta": "Plan your private Kerala journey",
+    "facts_used": []
+  }
+}

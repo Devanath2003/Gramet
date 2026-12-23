@@ -1,0 +1,26 @@
+created_at,name,email,consent,utm_source,utm_medium,utm_content,status,reply_seconds
+2026-12-02T22:00,Robert Price,robert.price0@example.com,true,,,,replied,33
+2026-11-06T18:00,Lukas Keller,lukas.keller1@example.com,true,linkedin,social,mc-2026w49-04,replied,34
+2026-12-18T17:00,Lukas Dubois,lukas.dubois2@example.com,true,instagram,social,mc-2026w52-01,replied,4
+2026-12-07T03:00,David Vogel,david.vogel3@example.com,true,google,cpc,,replied,53
+2026-11-08T11:00,Claire Brennan,claire.brennan4@example.com,true,linkedin,social,mc-2026w52-02,failed,12
+2026-11-02T18:00,Sophie Whitfield,sophie.whitfield5@example.com,true,linkedin,social,mc-2026w50-01,replied,14
+2026-11-19T07:00,Hannah Turner,hannah.turner6@example.com,true,,,,replied,15
+2026-12-05T00:00,David Vogel,david.vogel7@example.com,true,google,cpc,,replied,27
+2026-11-14T18:00,Claire Brennan,claire.brennan8@example.com,true,google,cpc,,replied,25
+2026-12-22T08:00,Hannah Mason,hannah.mason9@example.com,true,instagram,social,mc-2026w52-02,replied,8
+2026-11-28T10:00,Hannah Turner,hannah.turner10@example.com,true,blog,organic,mc-2026w52-05,replied,15
+2026-11-17T08:00,Pieter de Vries,pieter.devries11@example.com,true,instagram,social,mc-2026w50-03,replied,51
+2026-11-03T21:00,Michael Dubois,michael.dubois12@example.com,true,,,,failed,27
+2026-11-03T02:00,Claire Mason,claire.mason13@example.com,true,blog,organic,mc-2026w49-02,replied,43
+2026-11-23T07:00,Lukas Carter,lukas.carter14@example.com,true,blog,organic,mc-2026w50-06,replied,37
+2026-11-11T13:00,Hannah de Vries,hannah.devries15@example.com,true,,,,replied,22
+2026-11-10T02:00,Emma Dubois,emma.dubois16@example.com,true,linkedin,social,mc-2026w50-05,replied,13
+2026-12-18T20:00,Michael Price,michael.price17@example.com,true,instagram,social,mc-2026w50-04,replied,23
+2026-12-25T19:00,Sophie Carter,sophie.carter18@example.com,true,linkedin,social,mc-2026w52-06,replied,34
+2026-11-06T11:00,Sophie Shaw,sophie.shaw19@example.com,true,instagram,social,mc-2026w52-02,failed,6
+2026-12-23T00:00,Lukas Shaw,lukas.shaw20@example.com,true,google,cpc,,replied,33
+2026-11-14T18:00,Anja Dubois,anja.dubois21@example.com,true,instagram,social,mc-2026w52-03,replied,55
+2026-11-20T00:00,Pieter Turner,pieter.turner22@example.com,true,linkedin,social,mc-2026w52-06,replied,44
+2026-11-16T17:00,Claire Carter,claire.carter23@example.com,true,blog,organic,mc-2026w50-06,replied,7
+2026-11-14T09:00,Claire Price,claire.price24@example.com,true,blog,organic,mc-2026w52-02,replied,37

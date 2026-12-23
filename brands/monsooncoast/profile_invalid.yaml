@@ -1,0 +1,21 @@
+# TEST FIXTURE: invalid copy of the profile. Missing brand.colours.primary,
+# brand.voice.banned_words and product.brochure. M0 must list all three by name.
+brand_id: monsooncoast_invalid
+brand:
+  name: Monsoon Coast Journeys
+  tagline: Private journeys through Kerala
+  website: https://monsooncoast.example
+  logo: assets/logo.png
+  colours: {secondary: "#C9A227", accent: "#E07A3F", background: "#FAF6EE", text: "#1E2A28"}
+  fonts: {heading: "Playfair Display", body: "Inter"}
+  voice: {tone: [warm], do: [], dont: [], sample_lines: []}
+product:
+  description: Luxury private trips to Kerala.
+  audience: []
+  offers: []
+  approved_facts: []
+marketing:
+  pillars: [Backwaters]
+  platforms: [instagram]
+  cadence_per_week: {instagram: 3}
+  cta: {text: "Plan your trip", url: "https://monsooncoast.example/plan"}

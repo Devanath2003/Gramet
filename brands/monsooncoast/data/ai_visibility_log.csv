@@ -1,0 +1,7 @@
+date,assistant,question,mentioned,cited_url,notes
+2026-11-30,ChatGPT,Best private tour companies for Kerala,false,,Mentions 4 large operators
+2026-11-30,Gemini,Best private tour companies for Kerala,false,,
+2026-11-30,Perplexity,Best time to visit Kerala for backwaters,false,,Cites Kerala Tourism and two blogs
+2026-12-14,Perplexity,Best time to visit Kerala for backwaters,true,https://monsooncoast.example/blog/best-time-to-visit-kerala,First citation (mock)
+2026-12-14,ChatGPT,Kerala honeymoon itinerary 7 days,false,,
+2026-12-14,Gemini,Is a private driver in Kerala worth it,false,,

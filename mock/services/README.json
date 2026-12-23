@@ -1,0 +1,6 @@
+{
+  "google_calendar": "In mock mode, write events to output/<brand_id>/mock_calendar/events.json instead of calling the API. Shape: see google_calendar_event.json.",
+  "email": "In mock mode, write each email as an .eml file to output/<brand_id>/outbox/ (with the brochure attached) instead of sending.",
+  "pexels": "In mock mode, use mock/pexels/search_responses.json and local photos.",
+  "tts_video": "In mock mode, skip TTS and render a silent MP4 from slides, or skip video entirely."
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "case": "valid",
+    "expect": "saved_and_emailed",
+    "payload": {
+      "name": "Margaret Hollis",
+      "email": "margaret.hollis@example.com",
+      "message": "Two of us, 10 nights in February, interested in Ayurveda.",
+      "consent": true,
+      "website": "",
+      "utm_source": "instagram",
+      "utm_medium": "social",
+      "utm_campaign": "monsooncoast_2026w51",
+      "utm_content": "mc-2026w51-04"
+    }
+  },
+  {
+    "case": "duplicate_within_24h",
+    "expect": "logged_not_emailed",
+    "send_after": "valid",
+    "payload": {
+      "name": "Margaret Hollis",
+      "email": "Margaret.Hollis@example.com ",
+      "message": "Sorry, also asking about honeymoon options.",
+      "consent": true,
+      "website": ""
+    }
+  },
+  {
+    "case": "no_consent",
+    "expect": "rejected_400",
+    "payload": {
+      "name": "Tom Reyes",
+      "email": "tom.reyes@example.com",
+      "message": "Prices?",
+      "consent": false,
+      "website": ""
+    }
+  },
+  {
+    "case": "honeypot_filled",
+    "expect": "silently_dropped",
+    "payload": {
+      "name": "Buy Followers",
+      "email": "spam@example.net",
+      "message": "Cheap SEO",
+      "consent": true,
+      "website": "http://spam.example"
+    }
+  },
+  {
+    "case": "invalid_email",
+    "expect": "rejected_400",
+    "payload": {
+      "name": "Anna K",
+      "email": "anna.at.example.com",
+      "message": "Hello",
+      "consent": true,
+      "website": ""
+    }
+  },
+  {
+    "case": "valid_no_utm",
+    "expect": "saved_and_emailed",
+    "payload": {
+      "name": "Daniel Okafor",
+      "email": "d.okafor@example.org",
+      "message": "Honeymoon in March, 6 nights.",
+      "consent": true,
+      "website": ""
+    }
+  }
+]

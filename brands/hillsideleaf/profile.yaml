@@ -1,0 +1,55 @@
+# MOCK BRAND 2 - fictional, deliberately a different product (tea, not travel).
+# Used to prove the engine runs a second brand with zero code changes.
+brand_id: hillsideleaf
+brand:
+  name: Hillside Leaf Tea Co.
+  tagline: Single-estate tea, shipped fresh from the hills
+  website: https://hillsideleaf.example
+  logo: assets/logo.png
+  colours: {primary: "#2F5D3A", secondary: "#E8D8B0", accent: "#B5532E", background: "#FFFDF7", text: "#222222"}
+  fonts: {heading: "Lora", body: "Source Sans 3"}
+  voice:
+    tone: [friendly, knowledgeable, simple]
+    do: [Explain tea simply, Give one practical brewing tip where relevant]
+    dont: [No health or medical claims, No emojis on LinkedIn]
+    banned_words: [cure, detox, miracle, superfood, cheap]
+    sample_lines:
+      - "Good tea needs three things: fresh leaves, the right water temperature, and a little patience."
+      - "Each tin tells you the estate, the altitude and the month it was picked."
+product:
+  description: Premium single-estate loose-leaf tea sold online by subscription to customers in the UK and US.
+  audience:
+    - {name: UK tea enthusiasts, regions: [GB], needs: [quality, traceability, variety]}
+    - {name: US gift buyers, regions: [US], needs: [gift-ready packaging, easy ordering]}
+  offers:
+    - {id: O1, name: Monthly Discovery Box, summary: "Three 50 g single-estate teas each month", price_text: "£18 per month"}
+    - {id: O2, name: Estate Gift Tin, summary: "Two teas in a gift tin with a brewing card", price_text: "£32"}
+  approved_facts:
+    - {id: F1, text: "Every tea is from a single named estate.", source: "Company policy"}
+    - {id: F2, text: "The Monthly Discovery Box costs £18 per month and can be cancelled at any time.", source: "Price list (mock)"}
+    - {id: F3, text: "Orders ship within 2 working days.", source: "Company policy"}
+    - {id: F4, text: "Green tea is best brewed at 70 to 80°C.", source: "Brewing guide"}
+    - {id: F5, text: "The Estate Gift Tin costs £32.", source: "Price list (mock)"}
+  brochure: assets/brochure.pdf
+marketing:
+  pillars: [Brewing guides, Estate stories, Gifting, Tea basics]
+  platforms: [blog, instagram]
+  cadence_per_week: {blog: 1, instagram: 2}
+  cta: {text: "Start your Discovery Box", url: "https://hillsideleaf.example/subscribe"}
+  utm_defaults: {medium_by_platform: {instagram: social, blog: organic}}
+lead_reply:
+  from_name: Hillside Leaf Tea Co.
+  from_email: hello@hillsideleaf.example
+  subject: "Your tea guide is attached"
+  body_template: |
+    Hi {first_name},
+
+    Thanks for getting in touch. Our tea guide is attached.
+
+    Cheers,
+    Hillside Leaf
+
+    Reply "unsubscribe" to stop receiving emails.
+analytics:
+  currency: GBP
+  thresholds: {min_ctr: 0.015, max_cpa: 25, min_engagement_rate: 0.015, min_impressions_for_flag: 1000}

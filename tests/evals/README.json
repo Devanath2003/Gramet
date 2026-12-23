@@ -1,0 +1,10 @@
+{
+  "brand": "monsooncoast",
+  "length_limits": {
+    "instagram": 2200,
+    "linkedin": 3000,
+    "blog": 20000
+  },
+  "number_rule": "Every number in the text (prices, percentages, counts, durations) must appear in an approved fact or offer of the brand. Numbers inside fact tags like [F2] are ignored.",
+  "cta_rule": "Text must contain the brand CTA text or CTA URL, except blog bodies where the CTA is a separate field."
+}
