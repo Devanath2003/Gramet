@@ -58,6 +58,7 @@ def _log_call(
     finally:
         session.close()
 
+# For rendering the prompt - replacing the placeholders (eg - brandname) with actual variables
 def _render_prompt(prompt_name: str, variables: dict[str, Any], prompts_dir: Path) -> str:
     path = prompts_dir / f"{prompt_name}.md"
     if not path.exists():
@@ -72,9 +73,56 @@ def _render_prompt(prompt_name: str, variables: dict[str, Any], prompts_dir: Pat
 
     return _PLACEHOLDER_RE.sub(_replace, template)
 
+# For LLM output cleaning - to get cleaned JSON instead of markdown based LLM output
 def _extract_json_text(raw_text: str) -> str:
     cleaned = raw_text.strip()
     if cleaned.startswith("```"):
         cleaned = _CODE_FENCE_RE.sub("",cleaned).strip()
     return cleaned
+# Filepath creation for dev cache - make unique fingerprint json files saving output of different llm prompts as cache
+def _cahce_path(cache_dir: Path, provider: str, model: str, prompt_text: str) -> Path:
+    digest = hashlib.sha256(f"{provider}:{model}:{prompt_text}".encode("utf-8")).hexdigest()
+    return cache_dir/ f"{digest}.json"
+
+# To return mock response data - if brand specific response exist return that else return shared
+def _mock_response_path(mock_dir: Path, prompt_name: str, brand_id: str | None) -> Path:
+    base = mock_dir / "llm_responses"
+    if brand_id:
+        candidate = base / brand_id / f"{prompt_name}.json"
+        if candidate.exists():
+            return candidate
+    return base / f"{prompt_name}.json"
+
+def _call_openai_compat(
+        *,
+        url: str,
+        api_key: str, 
+        model: str, 
+        prompt_text: str,
+        schema_json: dict[str, Any],
+        timeout: float,
+) -> tuple[str, int]:
+    system_msg = (
+        "Return only a valid JSON object matching the requested schema. "
+        "Do not include commentary or markdown fences. "
+    )
+
+    payload = {
+        "model": model,
+        "temperature": 0.2,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": system_msg},
+            {"role": "user",
+             "content": f"{prompt_text}\n\nJSON Schema:\n{json.dumps(schema_json)}"},
+        ],
+    }
+    headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+    with httpx.Client(timeout=timeout) as client:
+        resp = client.post(url, headers=headers, json=payload)
+        resp.raise_for_status()
+        data = resp.json()
+    content = data["choices"][0]["message"]["content"]
+    tokens = int(data.get("usage",{}).get("total_tokens",0) or 0)
+    return content, tokens
 
