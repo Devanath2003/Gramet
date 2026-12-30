@@ -50,11 +50,41 @@ class Settings(BaseSettings):
             "write": self.role_write,
             "review": self.role_review
         }
-        
+
 
         if role not in role_map:
             raise ValueError(f"Unknown LLM role '{role}. Expected one of: reason, write, review")
         return [p.strip().lower() for p in role_map[role].splite(",") if p.strip()]
 
-    def provider_
+    def provider_credentials(self, provider: str) -> tuple[str, str]:
+        creds = {
+            "groq": (self.groq_api_key),
+            "gemini": (self.gemini_api_key, self.gemini_model),
+            "nvidia": (self.nvidia_api_key, self.nvidia_model),
+        }
+
+        if provider not in creds:
+            raise ValueError(f"Unknown LLM provider '{provider}'.")
+        return creds[provider]
+
+    @property
+    def brands_path(self) -> Path:
+        return Path(self.brands_dir)
+
+    @property
+    def mock_path(self) -> Path:
+        return Path(self.mock_dir)
+
+    @property
+    def output_path(self) -> Path:
+        return Path(self.output_dir)
+
+    @property
+    def prompts_path(self) -> Path:
+        return Path(self.prompts_dir)
+
+
+@lru_cache
+def get_settings() -> Settings:
+    return Settings()
 
