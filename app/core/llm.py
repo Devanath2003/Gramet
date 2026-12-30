@@ -1,0 +1,73 @@
+import hashlib
+import json
+import re
+import time
+from pathlib import Path
+from typing import Any, TypeVar
+
+import httpx
+from pydantic import BaseModel, ValidationError
+from sqlalchemy.orm import Session
+
+from app.core.config import Settings, get_settings
+from app.core.db import LLMCall, SessionLocal
+
+T = TypeVar("T", bound=BaseModel)
+
+_PLACEHOLDER_RE = re.compile(r"\{(\w+)\}")
+_CODE_FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```$", re.IGNORECASE)
+
+class LLMError(RuntimeError):
+    """Raise when an LLM call fails in mock or across all live providers."""
+
+def _log_call(
+        *,
+        db: Session | None,
+        brand_id: str | None,
+        role: str,
+        provider: str,
+        model: str,
+        prompt_name: str,
+        ok: bool,
+        latency_ms: int,
+        tokens: int = 0,
+        error: str | None = None,
+
+) -> None:
+    row = LLMCall(
+        brand_id=brand_id,
+        role=role,
+        provider=provider,
+        model=model,
+        prompt_name=prompt_name,
+        ok=ok,
+        latency_ms=latency_ms,
+        tokens=tokens,
+        error=error,
+    )
+
+    if db is not None:
+        db.add(row)
+        db.commit()
+        return
+
+    session = SessionLocal()
+    try:
+        session.add(row)
+        session.commit()
+    finally:
+        session.close()
+
+def _render_prompt(prompt_name: str, variables: dict[str, Any], prompts_dir: Path) -> str:
+    path = prompts_dir / f"{prompt_name}.md"
+    if not path.exists():
+        raise LLMError(f"Prompt file not found: {path}")
+    template = path.read_text(encoding="utf-8")
+
+    def _replace(match: re.Match[str]) -> str:
+        key = match.group(1)
+        if key not in variables:
+            return match.group(0)
+        return str(variables[key])
+
+    return _PLACEHOLDER_RE.sub(_replace, template)
