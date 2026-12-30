@@ -71,3 +71,10 @@ def _render_prompt(prompt_name: str, variables: dict[str, Any], prompts_dir: Pat
         return str(variables[key])
 
     return _PLACEHOLDER_RE.sub(_replace, template)
+
+def _extract_json_text(raw_text: str) -> str:
+    cleaned = raw_text.strip()
+    if cleaned.startswith("```"):
+        cleaned = _CODE_FENCE_RE.sub("",cleaned).strip()
+    return cleaned
+
