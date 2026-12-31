@@ -12,7 +12,7 @@ class Settings(BaseSettings):
 
     app_password: str = ""
     session_secret: str = "random_string_here"
-    database_url: str = "sqlilte:///./gtm_engine.db"
+    database_url: str = "sqlite:///./gtm_engine.db"
 
     llm_mode: str = "mock" # mock | live
     service_mode: str = "mock"
@@ -53,12 +53,12 @@ class Settings(BaseSettings):
 
 
         if role not in role_map:
-            raise ValueError(f"Unknown LLM role '{role}. Expected one of: reason, write, review")
-        return [p.strip().lower() for p in role_map[role].splite(",") if p.strip()]
+            raise ValueError(f"Unknown LLM role '{role}'. Expected one of: reason, write, review")
+        return [p.strip().lower() for p in role_map[role].split(",") if p.strip()]
 
     def provider_credentials(self, provider: str) -> tuple[str, str]:
         creds = {
-            "groq": (self.groq_api_key),
+            "groq": (self.groq_api_key,self.groq_model),
             "gemini": (self.gemini_api_key, self.gemini_model),
             "nvidia": (self.nvidia_api_key, self.nvidia_model),
         }
