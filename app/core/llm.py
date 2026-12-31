@@ -338,7 +338,7 @@ def call(
                     model=model,
                     prompt_name=prompt_name,
                     ok=False,
-                    latency_ms=int((time.monotonic() - start) * 1000)
+                    latency_ms=int((time.monotonic() - start) * 1000),
                     tokens = tokens,
                     error=err_msg
                 )
@@ -354,7 +354,7 @@ def call(
                 model=model,
                 prompt_name=prompt_name,
                 ok=False,
-                latency_ms=int((time.monotonic() - start) * 1000)
+                latency_ms=int((time.monotonic() - start) * 1000),
                 tokens=tokens,
                 error=err_msg,
             )
